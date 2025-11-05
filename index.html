@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Employee Directory Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h2>Employee Directory Dashboard</h2>
+    <button id="addEmpBtn" class="btn">+ Add Employee</button>
+  </header>
+
+  <section class="summary">
+    <div class="card-summary">
+      <h3>Total Employees</h3>
+      <p id="totalCount">0</p>
+    </div>
+    <div class="card-summary">
+      <h3>IT</h3>
+      <p id="itCount">0</p>
+    </div>
+    <div class="card-summary">
+      <h3>Admin</h3>
+      <p id="adminCount">0</p>
+    </div>
+    <div class="card-summary">
+      <h3>Finance</h3>
+      <p id="financeCount">0</p>
+    </div>
+    <div class="card-summary">
+      <h3>HR</h3>
+      <p id="hrCount">0</p>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="Search by name, department..." />
+    <button id="exportExcel" class="btn">Export to CSV</button>
+  </div>
+
+  <main id="employeeContainer" class="employee-container"> </main> 
+  
+
+  
+  <div id="empModal" class="modal">
+    <div class="modal-content">
+      <span class="closeBtn">&times;</span>
+      <h2 id="modalTitle">Add Employee</h2>
+      <form id="empForm">
+        <input type="text" id="name" placeholder="Enter Name" required />
+        <input type="email" id="email" placeholder="Enter Email (optional)" />
+        <input type="text" id="phone" placeholder="Enter Phone Number" required />
+        <select id="dept" required>
+          <option value="">Select Department</option>
+          <option value="IT">IT</option>
+          <option value="Admin">Admin</option>
+          <option value="Finance">Finance</option>
+          <option value="HR">HR</option>
+        </select>
+        <input type="text" id="desig" placeholder="Enter Designation " />
+        <input type="date" id="joinDate" />
+
+        <div class="form-row">
+          <button type="button" id="cancelBtn" class="btn cancel">Cancel</button>
+          <button type="submit" class="btn save-btn">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
